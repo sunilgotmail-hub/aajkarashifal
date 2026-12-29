@@ -14,8 +14,7 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#" aria-label="AajKaRashifal home">
-      <span class="brand-mark">✦</span>
-      <span>AajKa<span>Rashifal</span></span>
+      <span class="brand-mark">✦</span><span>AajKa<span>Rashifal</span></span>
     </a>
     <nav class="nav">
       <a href="#rashifal" data-hi="आज का राशिफल" data-en="Daily Horoscope">आज का राशिफल</a>
@@ -51,7 +50,7 @@
       </div>
       <div class="notice" id="dataNotice">
         <span class="notice-dot"></span>
-        <span data-hi="डेमो कंटेंट — लाइव राशिफल डेटा जोड़ने के बाद यह सेक्शन अपने आप अपडेट होगा।" data-en="Demo content — this section will update automatically after a live horoscope data source is connected.">डेमो कंटेंट — लाइव राशिफल डेटा जोड़ने के बाद यह सेक्शन अपने आप अपडेट होगा।</span>
+        <span id="noticeText">Live horoscope data is loading…</span>
       </div>
       <div class="zodiac-grid" id="zodiacGrid" aria-live="polite"></div>
     </section>
@@ -75,8 +74,13 @@
   <footer>
     <a class="brand footer-brand" href="#"><span class="brand-mark">✦</span><span>AajKa<span>Rashifal</span></span></a>
     <p>© <span id="year"></span> AajKaRashifal. <span data-hi="सर्वाधिकार सुरक्षित।" data-en="All rights reserved.">सर्वाधिकार सुरक्षित।</span></p>
-    <div class="footer-links"><a href="#" data-hi="गोपनीयता नीति" data-en="Privacy Policy">गोपनीयता नीति</a><a href="#" data-hi="संपर्क" data-en="Contact">संपर्क</a></div>
+    <div class="footer-links">
+      <a href="#" data-hi="गोपनीयता नीति" data-en="Privacy Policy">गोपनीयता नीति</a>
+      <a href="#" data-hi="संपर्क" data-en="Contact">संपर्क</a>
+      <a href="https://freehoroscopeapi.com" target="_blank" rel="noopener">Powered by FreeHoroscopeAPI</a>
+    </div>
   </footer>
+
   <div class="modal-backdrop" id="modalBackdrop" hidden>
     <article class="horoscope-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <button class="modal-close" id="modalClose" aria-label="Close">×</button>
@@ -84,8 +88,8 @@
       <p class="eyebrow dark" id="modalPeriod"></p>
       <h2 id="modalTitle"></h2>
       <p class="modal-copy" id="modalCopy"></p>
-      <div class="modal-meta"><span id="luckyColor"></span><span id="luckyNumber"></span></div>
-      <p class="demo-footnote" data-hi="यह उदाहरण डेमो टेक्स्ट है, वास्तविक दैनिक भविष्यवाणी नहीं।" data-en="This is sample demo text, not a live daily prediction.">यह उदाहरण डेमो टेक्स्ट है, वास्तविक दैनिक भविष्यवाणी नहीं।</p>
+      <div class="modal-meta" id="modalMeta"></div>
+      <p class="demo-footnote" id="modalFootnote">Astrology content is for general information and entertainment only.</p>
     </article>
   </div>
   <script src="script.js"></script>
