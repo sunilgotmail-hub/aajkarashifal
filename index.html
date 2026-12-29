@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AajKaRashifal par padhein 12 rashiyon ka daily, weekly aur monthly rashifal Hindi aur English mein.">
+  <meta name="theme-color" content="#17152f">
+  <title>AajKaRashifal — आज का राशिफल</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="AajKaRashifal home">
+      <span class="brand-mark">✦</span>
+      <span>AajKa<span>Rashifal</span></span>
+    </a>
+    <nav class="nav">
+      <a href="#rashifal" data-hi="आज का राशिफल" data-en="Daily Horoscope">आज का राशिफल</a>
+      <a href="#about" data-hi="हमारे बारे में" data-en="About">हमारे बारे में</a>
+    </nav>
+    <button id="languageToggle" class="language-toggle" type="button" aria-label="Switch language">हिंदी / EN</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-content">
+        <p class="eyebrow" data-hi="तारों की चाल, आपके दिन का संकेत" data-en="A little guidance from the stars">तारों की चाल, आपके दिन का संकेत</p>
+        <h1 data-hi="आज आपका दिन<br><em>कैसा रहने वाला है?</em>" data-en="What does today<br><em>have in store for you?</em>">आज आपका दिन<br><em>कैसा रहने वाला है?</em></h1>
+        <p class="hero-sub" data-hi="अपनी राशि चुनें और जानें आज के दिन के संकेत।" data-en="Choose your zodiac sign and explore today's horoscope.">अपनी राशि चुनें और जानें आज के दिन के संकेत।</p>
+        <a class="hero-cta" href="#rashifal" data-hi="अपनी राशि चुनें ↓" data-en="Choose your sign ↓">अपनी राशि चुनें ↓</a>
+      </div>
+      <div class="moon-art" aria-hidden="true"><span>☾</span><i>✧</i><b>✦</b><small>✧</small></div>
+    </section>
+
+    <section class="daily-section" id="rashifal">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark" data-hi="आपका दैनिक मार्गदर्शन" data-en="YOUR DAILY GUIDANCE">आपका दैनिक मार्गदर्शन</p>
+          <h2 data-hi="आज का राशिफल" data-en="Today's Horoscope">आज का राशिफल</h2>
+          <p class="date-line" id="todayDate"></p>
+        </div>
+        <div class="period-tabs" role="group" aria-label="Horoscope period">
+          <button class="period active" data-period="daily" data-hi="दैनिक" data-en="Daily">दैनिक</button>
+          <button class="period" data-period="weekly" data-hi="साप्ताहिक" data-en="Weekly">साप्ताहिक</button>
+          <button class="period" data-period="monthly" data-hi="मासिक" data-en="Monthly">मासिक</button>
+        </div>
+      </div>
+      <div class="notice" id="dataNotice">
+        <span class="notice-dot"></span>
+        <span data-hi="डेमो कंटेंट — लाइव राशिफल डेटा जोड़ने के बाद यह सेक्शन अपने आप अपडेट होगा।" data-en="Demo content — this section will update automatically after a live horoscope data source is connected.">डेमो कंटेंट — लाइव राशिफल डेटा जोड़ने के बाद यह सेक्शन अपने आप अपडेट होगा।</span>
+      </div>
+      <div class="zodiac-grid" id="zodiacGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="feature-strip">
+      <div class="feature"><span>☼</span><div><strong data-hi="करियर और काम" data-en="Career & Work">करियर और काम</strong><small data-hi="कामकाज के संकेत" data-en="Workplace outlook">कामकाज के संकेत</small></div></div>
+      <div class="feature"><span>♡</span><div><strong data-hi="प्रेम और रिश्ते" data-en="Love & Relationships">प्रेम और रिश्ते</strong><small data-hi="रिश्तों की दिशा" data-en="Relationship outlook">रिश्तों की दिशा</small></div></div>
+      <div class="feature"><span>₹</span><div><strong data-hi="धन और वित्त" data-en="Money & Finance">धन और वित्त</strong><small data-hi="वित्तीय सावधानी" data-en="Financial guidance">वित्तीय सावधानी</small></div></div>
+      <div class="feature"><span>✧</span><div><strong data-hi="स्वास्थ्य" data-en="Wellness">स्वास्थ्य</strong><small data-hi="सेहत का ध्यान" data-en="Well-being">सेहत का ध्यान</small></div></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div>
+        <p class="eyebrow dark" data-hi="आजकराशिफल के बारे में" data-en="ABOUT AAJKARASHIFAL">आजकराशिफल के बारे में</p>
+        <h2 data-hi="हर दिन की शुरुआत<br>थोड़ी स्पष्टता के साथ।" data-en="Start each day<br>with a little clarity.">हर दिन की शुरुआत<br>थोड़ी स्पष्टता के साथ।</h2>
+      </div>
+      <p data-hi="AajKaRashifal एक सरल हिंदी और अंग्रेज़ी राशिफल पोर्टल है। यहां प्रकाशित ज्योतिषीय सामग्री सामान्य जानकारी और मनोरंजन के उद्देश्य से है। इसे स्वास्थ्य, कानूनी या वित्तीय सलाह न समझें।" data-en="AajKaRashifal is a simple Hindi and English horoscope portal. Astrology content is for general information and entertainment only, and should not be treated as medical, legal or financial advice.">AajKaRashifal एक सरल हिंदी और अंग्रेज़ी राशिफल पोर्टल है। यहां प्रकाशित ज्योतिषीय सामग्री सामान्य जानकारी और मनोरंजन के उद्देश्य से है। इसे स्वास्थ्य, कानूनी या वित्तीय सलाह न समझें।</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">✦</span><span>AajKa<span>Rashifal</span></span></a>
+    <p>© <span id="year"></span> AajKaRashifal. <span data-hi="सर्वाधिकार सुरक्षित।" data-en="All rights reserved.">सर्वाधिकार सुरक्षित।</span></p>
+    <div class="footer-links"><a href="#" data-hi="गोपनीयता नीति" data-en="Privacy Policy">गोपनीयता नीति</a><a href="#" data-hi="संपर्क" data-en="Contact">संपर्क</a></div>
+  </footer>
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <article class="horoscope-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-symbol" id="modalSymbol"></div>
+      <p class="eyebrow dark" id="modalPeriod"></p>
+      <h2 id="modalTitle"></h2>
+      <p class="modal-copy" id="modalCopy"></p>
+      <div class="modal-meta"><span id="luckyColor"></span><span id="luckyNumber"></span></div>
+      <p class="demo-footnote" data-hi="यह उदाहरण डेमो टेक्स्ट है, वास्तविक दैनिक भविष्यवाणी नहीं।" data-en="This is sample demo text, not a live daily prediction.">यह उदाहरण डेमो टेक्स्ट है, वास्तविक दैनिक भविष्यवाणी नहीं।</p>
+    </article>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
