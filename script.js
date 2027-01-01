@@ -396,8 +396,8 @@ async function openSign(sign){
     }else{
       $("modalFootnote").textContent =
         lang==="hi"
-          ?"स्रोत: FreeHoroscopeAPI। ज्योतिष सामान्य जानकारी और मनोरंजन के लिए है।"
-          :"Source: FreeHoroscopeAPI. Astrology is for general information and entertainment only.";
+          ?""
+          :"";
     }
 
   }catch(error){
