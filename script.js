@@ -294,13 +294,12 @@ async function loadPeriod(which){
     }
 
     setNotice(
-      (lang==="hi"?"लाइव ":"Live ") +
-      periodNames[which].en +
-      " data · " +
-      (data.date || "Current period") +
-      (lang==="hi"?" · स्रोत से प्राप्त":" · Fetched from provider"),
-      "live"
-    );
+  (lang === "hi"
+    ? "आज का राशिफल अपडेट किया गया: "
+    : "Today's horoscope updated: ") +
+  (data.date || currentDate || ""),
+  "live"
+);
 
     render();
 
